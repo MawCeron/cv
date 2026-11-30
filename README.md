@@ -26,5 +26,5 @@ Requires `groff` (with `pdfmom`). The fonts are bundled in `fonts/`.
 
 - Both versions use US Letter and take two pages each. `.ne 1.3i` before *Projects* keeps a project from splitting across pages.
 - The links in the PDF (email, GitHub, LinkedIn, repos, EF SET certificate) are `pdfhref` annotations; the text looks plain.
-- Typography: [Ubuntu](https://design.ubuntu.com/font) (Ubuntu Font Licence). The icons are Font Awesome glyphs taken from a Nerd Font.
+- Typography: [Ubuntu](https://design.ubuntu.com/font) (Ubuntu Font Licence 1.0, text in `fonts/UFL.txt`). The icons are Font Awesome glyphs taken from a Nerd Font.
 - Nothing needs changing when you move to another machine: `build.sh` regenerates `fonts/devpdf/download` with the local paths.
