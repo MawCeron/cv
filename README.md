@@ -1,30 +1,30 @@
 # CV — Mauricio Cerón Medina
 
-Currículum en español e inglés, escrito en [groff/mom](https://www.schaffter.ca/mom/mom-01.html) y compilado a PDF con `pdfmom`.
+Résumé in Spanish and English, written in [groff/mom](https://www.schaffter.ca/mom/mom-01.html) and compiled to PDF with `pdfmom`.
 
-## Compilar
+## Build
 
 ```sh
 ./build.sh es     # cv_es.pdf
 ./build.sh en     # cv_en.pdf
-./build.sh all    # ambos
+./build.sh all    # both
 ```
 
-Requiere `groff` (con `pdfmom`). Las fuentes ya vienen en `fonts/`.
+Requires `groff` (with `pdfmom`). The fonts are bundled in `fonts/`.
 
-## Estructura
+## Layout
 
-| Archivo | Contenido |
+| File | Contents |
 |---|---|
-| `cv_es.mom`, `cv_en.mom` | El contenido de cada versión. **Aquí se edita.** |
-| `head.mom` | Página, márgenes, colores y fuente base |
-| `macros.mom` | Macros de la plantilla: `H` (sección), `CVJOB` (entrada), `CVB` (viñeta), `CVSK`/`CVSKL` (habilidades), `CONTACT` |
-| `build.sh` | Registra las fuentes en groff y ejecuta `pdfmom` |
-| `fonts/` | Ubuntu e iconos convertidos a Type 1 (gropdf no incrusta TrueType) |
+| `cv_es.mom`, `cv_en.mom` | The content of each version. **Edit these.** |
+| `head.mom` | Page size, margins, colors and base font |
+| `macros.mom` | Template macros: `H` (section), `CVJOB` (entry), `CVB` (bullet), `CVSK`/`CVSKL` (skills), `CONTACT` |
+| `build.sh` | Registers the fonts with groff and runs `pdfmom` |
+| `fonts/` | Ubuntu and icon fonts converted to Type 1 (gropdf cannot embed TrueType) |
 
-## Notas
+## Notes
 
-- Ambas versiones son hojas carta; cada una ocupa dos páginas. `.ne 1.3i` antes de *Proyectos* evita que un proyecto se parta entre hojas.
-- Los enlaces del PDF (correo, GitHub, LinkedIn, repos, certificado EF SET) son anotaciones `pdfhref`; el texto se ve normal.
-- Tipografía: [Ubuntu](https://design.ubuntu.com/font) (licencia Ubuntu Font Licence). Los iconos salen de glifos Font Awesome incluidos en una Nerd Font.
-- Al cambiar de máquina no hay que tocar nada: `build.sh` regenera `fonts/devpdf/download` con las rutas locales.
+- Both versions use US Letter and take two pages each. `.ne 1.3i` before *Projects* keeps a project from splitting across pages.
+- The links in the PDF (email, GitHub, LinkedIn, repos, EF SET certificate) are `pdfhref` annotations; the text looks plain.
+- Typography: [Ubuntu](https://design.ubuntu.com/font) (Ubuntu Font Licence). The icons are Font Awesome glyphs taken from a Nerd Font.
+- Nothing needs changing when you move to another machine: `build.sh` regenerates `fonts/devpdf/download` with the local paths.
