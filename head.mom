@@ -1,0 +1,22 @@
+.\" Classic single-column CV (moderncv-like). Render: pdfmom -Kutf8 cv_xx.mom > cv_xx.pdf
+.DOCTYPE NONE
+.PRINTSTYLE TYPESET
+.PAPER LETTER
+.L_MARGIN 0.65i
+.R_MARGIN 0.65i
+.T_MARGIN 0.45i
+.B_MARGIN 0.5i
+.FOOTER_MARGIN 0
+.PAGINATE OFF
+.HEADERS OFF
+.FAMILY UBUNTU
+.FT R
+.PT_SIZE 9
+.LS 11.5
+.HY OFF
+.NEWCOLOR ACCENT #0a84c8
+.NEWCOLOR GREY #666666
+.ds PDFHREF.TEXT.COLOUR black
+.so macros.mom
+.START
+.nf

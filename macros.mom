@@ -1,0 +1,75 @@
+.\" ---- section heading: $1 first letters (accent), $2 rest; rule to the right
+.de H
+.sp .8v
+.ps 15
+.FT B
+\\m[ACCENT]\\$1\\m[]\\$2\\h'.4m'\\l'|\\n[.l]u\\(ul'
+.FT R
+.ps 9
+.sp .2v
+..
+.\" ---- entry: $1 bold left, $2 accent italic right, $3 small-caps role, $4 dates
+.de CVJOB
+.sp .45v
+.FT B
+.ps 10
+\\$1\\h'|\\n[.l]u-\\w'\\f[I]\\$2'u'\\m[ACCENT]\\f[I]\\c
+.ie '\\$5'' \\$2\\f[R]\\m[]
+.el \\{\\
+.ds PDFHREF.TEXT.COLOUR ACCENT
+.pdfhref W -D \\$5 -A "\\f[R]\\m[black]\\c" -- \\$2
+.ds PDFHREF.TEXT.COLOUR black
+.\\}
+.br
+.FT R
+.ps 7.5
+\\m[GREY]\\$3\\h'|\\n[.l]u-\\w'\\f[I]\\$4'u'\\f[I]\\$4\\f[R]\\m[]
+.ps 9
+.br
+.sp 2p
+..
+.\" ---- bullet
+.de CVB
+.fi
+.in +1.2m
+.ti -1.2m
+\\(bu\\h'.6m'\\$1
+.br
+.in -1.2m
+.nf
+..
+.\" ---- skill row: label right-aligned in 1.5i column
+.de CVSK
+\\h'1.5i-\\w'\\$1'u'\\m[GREY]\\f[B]\\$1\\f[R]\\m[]\\h'.9m'\\&\\$2
+.br
+..
+.\" ---- skill row with an inline link: $1 label, $2 text before, $3 url, $4 link text, $5 text after
+.de CVSKL
+\\h'1.5i-\\w'\\$1'u'\\m[GREY]\\f[B]\\$1\\f[R]\\m[]\\h'.9m'\\&\\$2\\c
+.ds PDFHREF.TEXT.COLOUR black
+.pdfhref W -D \\$3 -A "\\m[black]\\c" -- \\$4
+\\&\\$5
+.br
+..
+.\" ---- centred contact line with plain-looking links
+.\" $1..: phone, mail, github, linkedin handles are fixed here
+.de CONTACT
+.ds CI1 \\f[ICONS]\\m[GREY]\\[uF095]\\m[]\\f[R]\\h'.3m'
+.ds CI2 \\f[ICONS]\\m[GREY]\\[uF0E0]\\m[]\\f[R]\\h'.3m'
+.ds CI3 \\f[ICONS]\\m[GREY]\\[uF09B]\\m[]\\f[R]\\h'.3m'
+.ds CI4 \\f[ICONS]\\m[GREY]\\[uF08C]\\m[]\\f[R]\\h'.3m'
+.ds CSEP \\h'.7m'\\(pc\\h'.7m'
+.ds CT1 (+52) 449 404 9048
+.ds CT2 ceron.maw@gmail.com
+.ds CT3 MawCeron
+.ds CT4 maw-ceron
+.nr CW \\w'\\*[CI1]\\*[CT1]\\*[CSEP]\\*[CI2]\\*[CT2]\\*[CSEP]\\*[CI3]\\*[CT3]\\*[CSEP]\\*[CI4]\\*[CT4]'
+.ds PDFHREF.TEXT.COLOUR black
+\\h'|(\\n[.l]u-\\n[CW]u)/2u'\\*[CI1]\\*[CT1]\\*[CSEP]\\*[CI2]\\c
+.pdfhref W -D mailto:ceron.maw@gmail.com -A "\\m[black]\\c" -- \\*[CT2]
+\\*[CSEP]\\*[CI3]\\c
+.pdfhref W -D https://github.com/MawCeron -A "\\m[black]\\c" -- \\*[CT3]
+\\*[CSEP]\\*[CI4]\\c
+.pdfhref W -D https://www.linkedin.com/in/maw-ceron -A "\\m[black]\\c" -- \\*[CT4]
+.br
+..

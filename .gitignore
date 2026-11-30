@@ -1,0 +1,6 @@
+# generated per machine (absolute font paths)
+fonts/devpdf/download
+# local backups / scratch
+sidebar/
+*.log
+*.png

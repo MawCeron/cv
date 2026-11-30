@@ -1,0 +1,66 @@
+.so head.mom
+.ce
+.ps 28
+\f[UBUNTUL]\m[GREY]Mauricio\m[]\f[R] \f[B]Cerón Medina\f[R]
+.ps 8
+.sp 4p
+.ce
+\m[ACCENT]\f[B]INGENIERO EN SISTEMAS DE SOFTWARE \(bu DESARROLLADOR C#/.NET\f[R]\m[]
+.ps 8.5
+.sp 4p
+.CONTACT
+.ps 9
+.H "Exp" "eriencia"
+.CVJOB "Grupo Nekane Capilar" "Aguascalientes, México" "RESPONSABLE DE TI" "Ene. 2026 \(en Presente"
+.CVB "Responsable único de TI: servidores y equipos Linux y Windows, red, Git propio (Forgejo en Podman), respaldos, app de etiquetas e implementación de Zoho CRM."
+.CVB "Reescritura desde cero del sistema de escaneo y etiquetado de almacén en C#/.NET y MariaDB, módulo por módulo. Reglas en procedimientos almacenados atómicos con pruebas en SQL y C#; v2.0.0 con actualización automática (Velopack)."
+.CVB "Modernización de dos ERP legados en PHP (Nekane y Envases) con patrón strangler y módulos verticales sobre el esquema existente: 54 despliegues en Nekane en menos de tres meses."
+.CVB "Estrategia de respaldos: restic y Backrest hacia un NAS Synology (SFTP/SMB), con volcado de bases de datos, retención escalonada y alertas por Telegram."
+.CVB "Endurecimiento de los ERP (bcrypt, secretos fuera del código, sesiones), atención de incidentes y plan de reconstrucción del servidor con Rocky Linux 10."
+.CVJOB "Servicios de Enfermería a Domicilio en Aguascalientes" "Aguascalientes, México" "DESARROLLO DE SISTEMA DE REGISTRO DE ASISTENCIA" "Oct. 2026 \(en Nov. 2026"
+.CVB "SEDA Asistencia de principio a fin: el personal registra entrada y salida de cada visita escaneando el QR del paciente; administración gestiona personal, pacientes y turnos, y exporta reportes."
+.CVB "PWA en SvelteKit/TypeScript sobre PocketBase (un solo proceso, SQLite) con reglas de negocio en el servidor y acceso por roles."
+.CVB "Despliegue en Rocky Linux tras Cloudflare Tunnel sin puertos abiertos; documentación técnica y registro de decisiones de arquitectura."
+.CVJOB "Business Parts" "Aguascalientes, México" "JEFE DE SISTEMAS Y DESARROLLO DE SOFTWARE" "Jul. 2014 \(en Dic. 2018, Jul. 2019 \(en Ene. 2026"
+.CVB "Más de 80 soluciones a medida en C# y .NET: escritorio (WPF), web (ASP.NET Web Forms, Razor Pages) y móvil (Xamarin) sobre SQL Server."
+.CVB "Administración de bases de datos SQL Server y Firebird: diseño de esquemas, procedimientos almacenados, optimización y respaldos."
+.CVB "Soporte técnico en sitio y remoto, y administración de la red y de servidores Windows."
+.CVJOB "AJR Consultores" "CDMX, México" "PROGRAMADOR" "Feb. 2019 \(en Jun. 2019"
+.CVB "Desarrollo de SICOMEX, aplicación web con ASP.NET Web Forms y Visual Basic .NET."
+.CVB "Reescritura de un procedimiento SQL crítico: la carga de más de 40,000 registros pasó de 90 minutos a 30 segundos."
+.CVB "Instalación, configuración y soporte técnico de SICOMEX con clientes."
+.CVJOB "Migesa" "CDMX, México" "TÉCNICO DE SOPORTE" "Ene. 2014 \(en Abr. 2014"
+.CVB "Respaldo, migración y actualización de equipos, configuración y soporte en sitio para AON México."
+.CVJOB "Centro de Maestros ``Ermilo Abreu Gómez'', Secretaría de Educación Pública" "CDMX, México" "RESPONSABLE DE INFORMÁTICA Y LABORATORIOS DE CÓMPUTO" "Ago. 2009 \(en Ene. 2010"
+.H "Edu" "cación"
+.CVJOB "UNITEC (Universidad Tecnológica de México)" "León, Guanajuato" "INGENIERÍA EN SISTEMAS DE SOFTWARE" "May. 2021 \(en Ago. 2023"
+.CVB "Revalidación de estudios realizados en el Instituto Tecnológico de Iztapalapa."
+.CVJOB "Instituto Tecnológico de Iztapalapa (ITIZ)" "CDMX, México" "INGENIERÍA EN SISTEMAS COMPUTACIONALES (TRUNCA)" "Ene. 2010 \(en Dic. 2013"
+.CVB "Se cursaron 6 de 9 semestres."
+.ne 1.3i
+.H "Pro" "yectos Personales"
+.CVJOB "lazyftp v0.4.3" "github.com/MawCeron/lazyftp" "GO, BUBBLE TEA" "2026" "https://github.com/MawCeron/lazyftp"
+.CVB "Cliente de terminal para FTP, FTPS y SFTP controlado con el teclado, inspirado en lazygit, con paneles local y remoto y progreso de transferencia en tiempo real."
+.CVB "Transferencia recursiva de directorios, selección múltiple por lotes, filtro difuso, ordenamiento y salto a ruta."
+.CVB "SFTP con ssh-agent, llaves, verificación de host keys y reconexión automática; contraseñas en el llavero del sistema; conexiones guardadas y hosts de ~/.ssh/config."
+.CVB "Empaquetado y publicado con GoReleaser y CI en GitHub Actions."
+.CVJOB "justwrite v1.0.1" "github.com/MawCeron/justwrite" "GO, BUBBLE TEA" "2026" "https://github.com/MawCeron/justwrite"
+.CVB "Editor de terminal sin distracciones para prosa: una página centrada de hasta 82 columnas y una sola línea de estado, con cada acción en un atajo de teclado."
+.CVB "Un binario estático sin cgo ni servidor gráfico, por lo que también corre en un writerdeck sin pantalla."
+.CVB "Paquetes para Linux (deb, rpm), macOS y Windows, en x86-64 y ARM."
+.CVJOB "Wassup v0.1.1" "github.com/MawCeron/Wassup" "RUST, GO, GTK 4" "2026" "https://github.com/MawCeron/Wassup"
+.CVB "Cliente nativo no oficial de WhatsApp para GNOME enfocado en bajo consumo de RAM: interfaz GTK 4/libadwaita en Rust y demonio en Go que habla el protocolo directamente, sin web view."
+.CVB "Se vincula como otro dispositivo por QR; texto, fotos, video, documentos, stickers, notas de voz, respuestas, reacciones, menciones y búsqueda en chats."
+.CVB "Sigue recibiendo mensajes y notificando con la ventana cerrada; sigue las guías de GNOME, con soporte de teclado y lectores de pantalla."
+.CVJOB "Myne v0.1.0" "github.com/calmecac-dev/myne" "RUST, GTK 4" "2026" "https://github.com/calmecac-dev/myne"
+.CVB "Editor de escritorio para documentos groff/mom: editor, vista previa del PDF y bitácora de compilación en una ventana, compilando en cada guardado (como TeXmaker para LaTeX)."
+.CVB "Rust con GTK 4, libadwaita, GtkSourceView y Poppler; funciona en Wayland y X11; interfaz traducida al español."
+.H "Hab" "ilidades"
+.sp 2p
+.CVSK "Programación" "C#, PHP, TypeScript, Go, Rust, Python, Java, SQL"
+.CVSK "Frameworks" ".NET, WPF, ASP.NET, Xamarin, Entity Framework, SvelteKit, GTK"
+.CVSK "Bases de datos" "SQL Server, MySQL, MariaDB, Firebird, SQLite, PocketBase"
+.CVSK "Herramientas" "Git, Forgejo, GitHub Actions, Docker, Podman, Visual Studio, VS Code, Postman"
+.CVSK "Infraestructura" "Linux (Rocky, Fedora), Windows Server, restic, Synology"
+.CVSK "Prácticas" "POO, MVVM, SOLID, pruebas unitarias, Agile/SCRUM"
+.CVSKL "Idiomas" "Español (nativo), Inglés (" "https://www.efset.org/cert/13cQEA" "EF SET: C2 Proficient" ")"
