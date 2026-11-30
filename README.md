@@ -1,4 +1,4 @@
-# CV — Mauricio Cerón Medina
+# Mauricio Cerón Medina's CV
 
 Résumé in Spanish and English, written in [groff/mom](https://www.schaffter.ca/mom/mom-01.html) and compiled to PDF with `pdfmom`.
 
@@ -16,7 +16,7 @@ Requires `groff` (with `pdfmom`). The fonts are bundled in `fonts/`.
 
 | File | Contents |
 |---|---|
-| `cv_es.mom`, `cv_en.mom` | The content of each version. **Edit these.** |
+| `cv_es.mom`, `cv_en.mom` | The content of each version. Edit these. |
 | `head.mom` | Page size, margins, colors and base font |
 | `macros.mom` | Template macros: `H` (section), `CVJOB` (entry), `CVB` (bullet), `CVSK`/`CVSKL` (skills), `CONTACT` |
 | `build.sh` | Registers the fonts with groff and runs `pdfmom` |
