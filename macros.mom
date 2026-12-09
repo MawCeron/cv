@@ -52,21 +52,25 @@
 .br
 ..
 .\" ---- centred contact line with plain-looking links
-.\" $1..: phone, mail, github, linkedin handles are fixed here
+.\" $1..: phone, mail, website, github, linkedin handles are fixed here
 .de CONTACT
 .ds CI1 \\f[ICONS]\\m[GREY]\\[uF095]\\m[]\\f[R]\\h'.3m'
 .ds CI2 \\f[ICONS]\\m[GREY]\\[uF0E0]\\m[]\\f[R]\\h'.3m'
 .ds CI3 \\f[ICONS]\\m[GREY]\\[uF09B]\\m[]\\f[R]\\h'.3m'
 .ds CI4 \\f[ICONS]\\m[GREY]\\[uF08C]\\m[]\\f[R]\\h'.3m'
+.ds CI5 \\f[ICONS]\\m[GREY]\\[uF0AC]\\m[]\\f[R]\\h'.3m'
 .ds CSEP \\h'.7m'\\(pc\\h'.7m'
 .ds CT1 (+52) 449 404 9048
 .ds CT2 ceron.maw@gmail.com
 .ds CT3 MawCeron
 .ds CT4 maw-ceron
-.nr CW \\w'\\*[CI1]\\*[CT1]\\*[CSEP]\\*[CI2]\\*[CT2]\\*[CSEP]\\*[CI3]\\*[CT3]\\*[CSEP]\\*[CI4]\\*[CT4]'
+.ds CT5 mawceron.dev
+.nr CW \\w'\\*[CI1]\\*[CT1]\\*[CSEP]\\*[CI2]\\*[CT2]\\*[CSEP]\\*[CI5]\\*[CT5]\\*[CSEP]\\*[CI3]\\*[CT3]\\*[CSEP]\\*[CI4]\\*[CT4]'
 .ds PDFHREF.TEXT.COLOUR black
 \\h'|(\\n[.l]u-\\n[CW]u)/2u'\\*[CI1]\\*[CT1]\\*[CSEP]\\*[CI2]\\c
 .pdfhref W -D mailto:ceron.maw@gmail.com -A "\\m[black]\\c" -- \\*[CT2]
+\\*[CSEP]\\*[CI5]\\c
+.pdfhref W -D https://mawceron.dev -A "\\m[black]\\c" -- \\*[CT5]
 \\*[CSEP]\\*[CI3]\\c
 .pdfhref W -D https://github.com/MawCeron -A "\\m[black]\\c" -- \\*[CT3]
 \\*[CSEP]\\*[CI4]\\c
