@@ -61,14 +61,14 @@
 .ds CI5 \\f[ICONS]\\m[GREY]\\[uF0AC]\\m[]\\f[R]\\h'.3m'
 .ds CSEP \\h'.7m'\\(pc\\h'.7m'
 .ds CT1 (+52) 449 404 9048
-.ds CT2 ceron.maw@gmail.com
+.ds CT2 hola@mawceron.dev
 .ds CT3 MawCeron
 .ds CT4 maw-ceron
 .ds CT5 mawceron.dev
 .nr CW \\w'\\*[CI1]\\*[CT1]\\*[CSEP]\\*[CI2]\\*[CT2]\\*[CSEP]\\*[CI5]\\*[CT5]\\*[CSEP]\\*[CI3]\\*[CT3]\\*[CSEP]\\*[CI4]\\*[CT4]'
 .ds PDFHREF.TEXT.COLOUR black
 \\h'|(\\n[.l]u-\\n[CW]u)/2u'\\*[CI1]\\*[CT1]\\*[CSEP]\\*[CI2]\\c
-.pdfhref W -D mailto:ceron.maw@gmail.com -A "\\m[black]\\c" -- \\*[CT2]
+.pdfhref W -D mailto:hola@mawceron.dev -A "\\m[black]\\c" -- \\*[CT2]
 \\*[CSEP]\\*[CI5]\\c
 .pdfhref W -D https://mawceron.dev -A "\\m[black]\\c" -- \\*[CT5]
 \\*[CSEP]\\*[CI3]\\c
